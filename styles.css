@@ -1,0 +1,55 @@
+:root {
+  --section-space-y: 5rem;
+  --nav-offset: 72px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+.navbar {
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
+}
+
+.section-block {
+  padding-top: var(--section-space-y);
+  padding-bottom: var(--section-space-y);
+  scroll-margin-top: calc(var(--nav-offset) + 1rem);
+}
+
+.image-placeholder {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed #6c757d;
+  background: repeating-linear-gradient(
+    135deg,
+    #f8f9fa,
+    #f8f9fa 12px,
+    #e9ecef 12px,
+    #e9ecef 24px
+  );
+  color: #495057;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.image-placeholder-sm {
+  min-height: 180px;
+}
+
+#contact .card {
+  border-radius: 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --section-space-y: 4rem;
+    --nav-offset: 64px;
+  }
+}
